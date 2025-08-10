@@ -9,6 +9,8 @@ const Header = ({ currentPage, setCurrentPage }) => {
   const navigateTo = (page) => {
     setCurrentPage(page)
     setIsMenuOpen(false)
+    // Scroll to top when navigating
+    window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
   const PlaceholderLogo = () => (
@@ -56,6 +58,12 @@ const Header = ({ currentPage, setCurrentPage }) => {
               Produk Unggulan
             </button>
             <button
+              onClick={() => navigateTo("kebudayaan")}
+              className={`cursor-pointer hover:text-green-500 transition-colors ${currentPage === "kebudayaan" ? "text-white font-bold" : ""}`}
+            >
+              Kebudayaan
+            </button>
+            <button
               onClick={() => navigateTo("kontak")}
               className={`cursor-pointer hover:text-green-500 transition-colors ${currentPage === "kontak" ? "text-white font-bold" : ""}`}
             >
@@ -84,6 +92,12 @@ const Header = ({ currentPage, setCurrentPage }) => {
                 className={`cursor-pointer text-left py-2 hover:text-green-200 transition-colors ${currentPage === "profil" ? "text-green-200 font-semibold" : ""}`}
               >
                 Profil Desa
+              </button>
+              <button
+                onClick={() => navigateTo("kebudayaan")}
+                className={`cursor-pointer text-left py-2 hover:text-green-200 transition-colors ${currentPage === "kebudayaan" ? "text-green-200 font-semibold" : ""}`}
+              >
+                Kebudayaan
               </button>
               <button
                 onClick={() => navigateTo("produk")}

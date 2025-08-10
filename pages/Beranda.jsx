@@ -26,13 +26,19 @@ const Beranda = ({ setCurrentPage }) => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button
-                onClick={() => setCurrentPage("profil")}
+                onClick={() => {
+                  setCurrentPage("profil")
+                  window.scrollTo({ top: 0, behavior: 'smooth' })
+                }}
                 className="bg-green-700 text-white px-8 py-3 rounded-lg text-lg font-semibold hover:bg-green-800 transition-colors"
               >
                 Jelajahi Profil Desa
               </button>
               <button
-                onClick={() => setCurrentPage("produk")}
+                onClick={() => {
+                  setCurrentPage("produk")
+                  window.scrollTo({ top: 0, behavior: 'smooth' })
+                }}
                 className="bg-blue-600 text-white px-8 py-3 rounded-lg text-lg font-semibold hover:bg-blue-700 transition-colors"
               >
                 Lihat Produk Unggulan

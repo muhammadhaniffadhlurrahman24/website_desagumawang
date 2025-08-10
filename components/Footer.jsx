@@ -35,7 +35,10 @@ const Footer = ({ setCurrentPage }) => {
             <ul className="space-y-2">
               <li>
                 <button
-                  onClick={() => setCurrentPage("beranda")}
+                  onClick={() => {
+                    setCurrentPage("beranda")
+                    window.scrollTo({ top: 0, behavior: 'smooth' })
+                  }}
                   className="text-gray-300 cursor-pointer hover:text-white transition-colors"
                 >
                   Beranda
@@ -43,7 +46,10 @@ const Footer = ({ setCurrentPage }) => {
               </li>
               <li>
                 <button
-                  onClick={() => setCurrentPage("profil")}
+                  onClick={() => {
+                    setCurrentPage("profil")
+                    window.scrollTo({ top: 0, behavior: 'smooth' })
+                  }}
                   className="text-gray-300 cursor-pointer hover:text-white transition-colors"
                 >
                   Profil Desa
@@ -51,7 +57,10 @@ const Footer = ({ setCurrentPage }) => {
               </li>
               <li>
                 <button
-                  onClick={() => setCurrentPage("produk")}
+                  onClick={() => {
+                    setCurrentPage("produk")
+                    window.scrollTo({ top: 0, behavior: 'smooth' })
+                  }}
                   className="text-gray-300 cursor-pointer hover:text-white transition-colors"
                 >
                   Produk Unggulan
@@ -59,7 +68,21 @@ const Footer = ({ setCurrentPage }) => {
               </li>
               <li>
                 <button
-                  onClick={() => setCurrentPage("kontak")}
+                  onClick={() => {
+                    setCurrentPage("kebudayaan")
+                    window.scrollTo({ top: 0, behavior: 'smooth' })
+                  }}
+                  className="text-gray-300 cursor-pointer hover:text-white transition-colors"
+                >
+                  Kebudayaan
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={() => {
+                    setCurrentPage("kontak")
+                    window.scrollTo({ top: 0, behavior: 'smooth' })
+                  }}
                   className="text-gray-300 cursor-pointer hover:text-white transition-colors"
                 >
                   Hubungi Kami
